@@ -906,6 +906,71 @@
         "정지 프레임의 시각 발상만 사용; 원본의 전체 내용 또는 효과를 검증하지 않음.",
         "후보에 한하며 완성 원고·시각 승인·실제 구현으로 기록하지 않음."
       ]
+    },
+    {
+      "id": "2026-11-30-artifact-border-context",
+      "kind": "editing_candidate",
+      "label_ko": "기록물 테두리로 안쪽 장면과 현재 공간 구별하기",
+      "sources": [
+        {
+          "video_id": "mPjMCiH5-Qo",
+          "url": "https://www.youtube.com/watch?v=mPjMCiH5-Qo",
+          "sample_seconds": [
+            825,
+            830,
+            835,
+            1315,
+            1320
+          ],
+          "scope": "partially_occluded_muted_paused_frames_only"
+        }
+      ],
+      "observation": "가시 영역에서 사진 테두리와 바깥 나무 바닥이 함께 보이며 인쇄물 안쪽 인물·나무 이미지를 별도 면으로 나눈다. 상단과 일부 하단은 가려져 전체 프레임 구성·움직임·실제 이야기 인과는 미확인.",
+      "proposal": "우리 영상에서 기록물의 안쪽 장면을 보여줄 때 종이 모서리와 바깥 작업면 한쪽을 남겨 현재 공간과 기록 내용을 구별한다. 확인 행동은 새 카메라 자산에서 보여주고, 기록물 안으로 화면을 채우는 전환이 필요하면 시점 변화임을 명확하게 설계한다. 이 전환은 우리 제작 제안이며 원본에서 관찰한 동작이 아니다.",
+      "related_catalog_techniques": [
+        "space_clue_action",
+        "clue_directed_motion",
+        "foreground_depth"
+      ],
+      "difference_from_existing": "새 효과 ID가 아닌 기록물 매체의 면 구별을 위한 구체적인 구도 후보. 기존 가림·접촉 면 변화와 달리 종이 안의 재현과 현재 물리 공간이 혼동되지 않게 하는 기준이다. 사진 단서 자체는 031에 이미 존재한다.",
+      "apply_when": [
+        "원고에서 인쇄물·도면·쪽지 안쪽 정보와 현재 장소를 구분해야 할 때",
+        "테두리·바깥 면을 남겨도 결정적 단서 한 개가 모바일에서 충분히 크게 보일 때"
+      ],
+      "avoid_when": [
+        "작은 글씨·숫자를 읽어야 해 테두리가 단서 영역을 지나치게 줄일 때",
+        "종이 안의 인물을 현장에 실제로 서 있는 존재로 오인시키거나 공개 시점을 앞당길 때",
+        "사진 한 장의 반복 확대·흔들림으로 새 카메라 자산을 대신할 때",
+        "원본 사진·인물·저주 거래 서사를 복제하거나 031의 사진 결말을 반복할 때"
+      ],
+      "suitable_visual_styles": [
+        "horror_paper_stage",
+        "horror_ink_charcoal",
+        "horror_rough_2d"
+      ],
+      "style_limits": "종이극은 카드지 모서리·절단면, 목탄·거친 2D는 재료 윤곽을 유지한다. 실사 사진이나 카메라 효과를 강제하지 않음. 픽셀은 해당 프로젝트 채택 시 격자 가독성을 별도 검토.",
+      "qa": [
+        "각 새 원본을 두 번 검사하고 종이 테두리·안쪽 이미지·바깥 면의 앞뒤와 투시 대조",
+        "모바일 가로·세로 별도 구도에서 결정적 단서와 테두리가 함께 읽히는지 확인",
+        "최종 음성에 맞춰 기록물/현장 시점 구분·접촉·공개 시점을 연속 출력으로 검사",
+        "기록물 컷 이후 실제 확인 행동을 위한 새 시점 자산을 확보하고 반복 크롭만 남지 않는지 확인"
+      ],
+      "usage_status": "candidate_not_selected_or_implemented",
+      "report_path": "planning/horror-reference-monitoring/2026-11-30/report.ko.md",
+      "reviewed_at": "2026-11-30T10:07:38+09:00",
+      "overlap_check": {
+        "project_id": "2026-031-carts-barrier-depot",
+        "evidence_paths": [
+          "projects/2026-031-carts-barrier-depot/00_brief/brief.md",
+          "projects/2026-031-carts-barrier-depot/01_script/editing-plan.json",
+          "projects/2026-031-carts-barrier-depot/05_review/editing-review.md"
+        ],
+        "result": "031 C01 사진 단서와 겹치므로 독립 소재 후보를 만들지 않음. 위 문서만 대조했으며 완료 영상 재검수·새 후보 실제 채택을 뜻하지 않음."
+      },
+      "limitations": [
+        "정지 화면의 구도만 근거. 원본 모션·전환·오디오·효과·전체 사건 미검증.",
+        "후보이며 기본값·실제 구현·출력 검수 완료로 표시하지 않음."
+      ]
     }
   ]
 }
