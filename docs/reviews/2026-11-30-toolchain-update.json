@@ -1,0 +1,723 @@
+{
+  "date": "2026-11-30",
+  "automation_id": "hyperframes",
+  "triggered_at": "2026-11-29T23:59:14.132Z",
+  "recorded_at": "2026-11-30T09:06:49+09:00",
+  "branch": "main",
+  "starting_head": "3e906762392d0e0ab1451f40acea821792925b31",
+  "preexisting_status_entries": 2707,
+  "versions_before": {
+    "hyperframes": "0.9.83",
+    "uv": "0.13.9",
+    "node": "22.23.5",
+    "python": "3.14.10",
+    "ffmpeg": "9.0.2",
+    "canvas": "3.2.3",
+    "npm": "10.9.9"
+  },
+  "versions_after": {
+    "hyperframes": "0.9.107",
+    "uv": "uv 0.13.10 (Homebrew 2026-11-24 aarch64-apple-darwin)",
+    "node": "v22.23.5",
+    "python": "Python 3.14.10",
+    "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "canvas": "3.2.3",
+    "npm": "10.9.9"
+  },
+  "python_changes": [
+    {
+      "name": "mlx",
+      "before": "0.32.4",
+      "after": "0.32.5"
+    },
+    {
+      "name": "filelock",
+      "before": "4.3.0",
+      "after": "4.3.2"
+    },
+    {
+      "name": "packaging",
+      "before": "26.3",
+      "after": "26.4"
+    },
+    {
+      "name": "mlx-metal",
+      "before": "0.32.4",
+      "after": "0.32.5"
+    },
+    {
+      "name": "regex",
+      "before": "2026.11.19",
+      "after": "2026.11.25"
+    },
+    {
+      "name": "huggingface_hub",
+      "before": "2.4.0",
+      "after": "2.5.0"
+    },
+    {
+      "name": "charset-normalizer",
+      "before": "3.5.2",
+      "after": "3.5.3"
+    }
+  ],
+  "npm_changes": [
+    {
+      "path": "node_modules/@img/sharp-darwin-arm64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-darwin-x64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-freebsd-wasm32",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-darwin-arm64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-darwin-x64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-arm",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-arm64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-ppc64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-riscv64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-s390x",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-x64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linuxmusl-arm64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linuxmusl-x64",
+      "before": "1.3.4",
+      "after": "1.3.5"
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-arm",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-arm64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-ppc64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-riscv64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-s390x",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-x64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linuxmusl-arm64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-linuxmusl-x64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-wasm32",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-webcontainers-wasm32",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-win32-arm64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-win32-ia32",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@img/sharp-win32-x64",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/@puppeteer/browsers",
+      "before": "3.2.7",
+      "after": "3.3.0"
+    },
+    {
+      "path": "node_modules/devtools-protocol",
+      "before": "0.0.1717327",
+      "after": "0.0.1724436"
+    },
+    {
+      "path": "node_modules/hono",
+      "before": "4.13.20",
+      "after": "4.13.23"
+    },
+    {
+      "path": "node_modules/hyperframes",
+      "before": "0.9.83",
+      "after": "0.9.107"
+    },
+    {
+      "path": "node_modules/modern-tar",
+      "before": "0.8.6",
+      "after": "0.8.7"
+    },
+    {
+      "path": "node_modules/postcss",
+      "before": "8.5.33",
+      "after": "8.5.34"
+    },
+    {
+      "path": "node_modules/puppeteer-core",
+      "before": "25.18.1",
+      "after": "25.19.0"
+    },
+    {
+      "path": "node_modules/sharp",
+      "before": "0.35.5",
+      "after": "0.35.6"
+    },
+    {
+      "path": "node_modules/source-map-js",
+      "before": "1.2.4",
+      "after": "1.3.0"
+    },
+    {
+      "path": "node_modules/string_decoder",
+      "before": "1.3.0",
+      "after": "1.4.0"
+    },
+    {
+      "path": "node_modules/tar-fs",
+      "before": "2.1.5",
+      "after": "2.1.6"
+    },
+    {
+      "path": "node_modules/ws",
+      "before": "8.23.0",
+      "after": "8.23.1"
+    }
+  ],
+  "homebrew_changes": [
+    {
+      "name": "dav1d",
+      "before": "1.5.3 1.5.4",
+      "after": "1.5.5 1.5.3 1.5.4"
+    },
+    {
+      "name": "ffmpeg",
+      "before": "9.0.2 8.1.2_1 9.0.2_1",
+      "after": "9.0.2 8.1.2_1 9.1 9.0.2_1"
+    },
+    {
+      "name": "node@22",
+      "before": "22.23.3_3 22.23.5_1 22.23.3_2 22.23.4 22.23.4_2 22.23.3_1 22.22.0_1",
+      "after": "22.23.3_3 22.23.5_1 22.23.3_2 22.23.4 22.23.4_2 22.23.5_2 22.23.3_1 22.22.0_1"
+    },
+    {
+      "name": "sdl3",
+      "before": "3.4.12 3.4.18",
+      "after": "3.4.12 3.4.20 3.4.18"
+    },
+    {
+      "name": "simdjson",
+      "before": "4.3.0 5.0.0 5.1.1 5.0.5 5.0.3 5.2.0",
+      "after": "5.3.0 4.3.0 5.0.0 5.1.1 5.0.5 5.0.3 5.2.0"
+    },
+    {
+      "name": "svt-av1",
+      "before": "4.1.0 4.2.0",
+      "after": "4.3.0 4.1.0 4.2.0"
+    },
+    {
+      "name": "uv",
+      "before": "0.13.5 0.12.23 0.13.7 0.13.0 0.13.9 0.13.8 0.13.1 0.13.6 0.10.6",
+      "after": "0.13.10 0.13.5 0.12.23 0.13.7 0.13.0 0.13.9 0.13.8 0.13.1 0.13.6 0.10.6"
+    }
+  ],
+  "python_registry_review": [
+    {
+      "name": "mlx",
+      "installed": "0.32.4",
+      "latest": "0.32.5",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "setuptools",
+      "installed": "84.2.1",
+      "latest": "84.2.1",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "httpcore2",
+      "installed": "2.16.2",
+      "latest": "2.16.2",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "filelock",
+      "installed": "4.3.0",
+      "latest": "4.3.2",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "packaging",
+      "installed": "26.3",
+      "latest": "26.4",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "networkx",
+      "installed": "3.7",
+      "latest": "3.7",
+      "requires_python": "!=3.14.1,>=3.12"
+    },
+    {
+      "name": "numpy",
+      "installed": "2.5.5",
+      "latest": "2.5.5",
+      "requires_python": ">=3.12"
+    },
+    {
+      "name": "Pygments",
+      "installed": "2.21.0",
+      "latest": "2.21.0",
+      "requires_python": ">=3.9"
+    },
+    {
+      "name": "httpx2",
+      "installed": "2.16.2",
+      "latest": "2.16.2",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "requests",
+      "installed": "2.34.2",
+      "latest": "2.34.2",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "pip",
+      "installed": "26.3",
+      "latest": "26.3",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "click",
+      "installed": "8.5.1",
+      "latest": "8.5.1",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "mlx-whisper",
+      "installed": "0.4.3",
+      "latest": "0.4.3",
+      "requires_python": ">=3.8"
+    },
+    {
+      "name": "iniconfig",
+      "installed": "2.3.1",
+      "latest": "2.3.1",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "pillow",
+      "installed": "13.0.0",
+      "latest": "13.0.0",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "sympy",
+      "installed": "1.14.0",
+      "latest": "1.14.0",
+      "requires_python": ">=3.9"
+    },
+    {
+      "name": "pluggy",
+      "installed": "1.7.0",
+      "latest": "1.7.0",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "numba",
+      "installed": "0.68.1",
+      "latest": "0.68.1",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "tqdm",
+      "installed": "4.70.1",
+      "latest": "4.70.1",
+      "requires_python": ">=3.8"
+    },
+    {
+      "name": "urllib3",
+      "installed": "2.8.0",
+      "latest": "2.8.0",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "h11",
+      "installed": "0.16.0",
+      "latest": "0.16.0",
+      "requires_python": ">=3.8"
+    },
+    {
+      "name": "mlx-metal",
+      "installed": "0.32.4",
+      "latest": "0.32.5",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "mpmath",
+      "installed": "1.3.0",
+      "latest": "1.4.1",
+      "requires_python": ">=3.9"
+    },
+    {
+      "name": "fsspec",
+      "installed": "2026.9.0",
+      "latest": "2026.9.0",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "truststore",
+      "installed": "0.10.5",
+      "latest": "0.10.5",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "python-dotenv",
+      "installed": "1.2.4",
+      "latest": "1.2.4",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "certifi",
+      "installed": "2026.11.20",
+      "latest": "2026.11.20",
+      "requires_python": ">=3.7"
+    },
+    {
+      "name": "llvmlite",
+      "installed": "0.50.0",
+      "latest": "0.50.0",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "pytest",
+      "installed": "9.2.0",
+      "latest": "9.2.0",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "Jinja2",
+      "installed": "3.1.6",
+      "latest": "3.1.6",
+      "requires_python": ">=3.7"
+    },
+    {
+      "name": "regex",
+      "installed": "2026.11.19",
+      "latest": "2026.11.25",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "anyio",
+      "installed": "4.16.0",
+      "latest": "4.16.0",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "tiktoken",
+      "installed": "0.14.0",
+      "latest": "0.14.0",
+      "requires_python": ">=3.9"
+    },
+    {
+      "name": "more-itertools",
+      "installed": "11.2.1",
+      "latest": "11.2.1",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "typing_extensions",
+      "installed": "4.16.0",
+      "latest": "4.16.0",
+      "requires_python": ">=3.9"
+    },
+    {
+      "name": "MarkupSafe",
+      "installed": "3.0.4",
+      "latest": "3.0.4",
+      "requires_python": ">=3.9"
+    },
+    {
+      "name": "hf-xet",
+      "installed": "1.8.0",
+      "latest": "1.8.0",
+      "requires_python": ">=3.8"
+    },
+    {
+      "name": "torch",
+      "installed": "2.15.0",
+      "latest": "2.15.0",
+      "requires_python": ">=3.11"
+    },
+    {
+      "name": "huggingface_hub",
+      "installed": "2.4.0",
+      "latest": "2.5.0",
+      "requires_python": ">=3.10.0"
+    },
+    {
+      "name": "charset-normalizer",
+      "installed": "3.5.2",
+      "latest": "3.5.3",
+      "requires_python": ">=3.7"
+    },
+    {
+      "name": "scipy",
+      "installed": "1.18.1",
+      "latest": "1.18.1",
+      "requires_python": ">=3.12"
+    },
+    {
+      "name": "PyYAML",
+      "installed": "6.0.4",
+      "latest": "6.0.4",
+      "requires_python": ">=3.10"
+    },
+    {
+      "name": "idna",
+      "installed": "3.20",
+      "latest": "3.20",
+      "requires_python": ">=3.9"
+    }
+  ],
+  "node22": {
+    "official_support_end": "2027-04-30",
+    "homebrew_deprecated": true,
+    "major_changed": false
+  },
+  "held": [
+    {
+      "package": "mpmath",
+      "latest": "1.4.1",
+      "selected": "1.3.0",
+      "reason": "SymPy 1.14.0 requires <1.4."
+    }
+  ],
+  "validation": {
+    "candidate_tests": 69,
+    "final_tests": 69,
+    "python_requirements_checked": 43,
+    "pip_check": "pass",
+    "uv_pip_check": "pass",
+    "candidate_alignment_ratio": 1.0,
+    "final_alignment_ratio": 1.0,
+    "python_runtime": {
+      "metal": 328350.0,
+      "device": "Device(gpu, 0)",
+      "numpy": "2.5.5",
+      "numba": "0.68.1",
+      "torch": "2.15.0",
+      "pillow": "13.0.0",
+      "httpx2": "2.16.2",
+      "ssl": "OpenSSL 4.1.0 23 Oct 2026",
+      "pillow_rgb_rgba_png_roundtrip": "passed",
+      "httpx2_tls_get": "200"
+    },
+    "npm_audit_total": {
+      "baseline": 0,
+      "candidate": 0,
+      "repro": 0,
+      "final": 0
+    },
+    "isolated_npm_ci": "pass",
+    "brew_linkage": [
+      "node@22",
+      "uv",
+      "python@3.14",
+      "ffmpeg"
+    ],
+    "old_kegs_retained": true,
+    "homebrew_developer_mode_final": "disabled",
+    "lint": {
+      "errors": 0,
+      "warnings": 1,
+      "warning": "font_face_local_only"
+    },
+    "renders": [
+      {
+        "format": "landscape",
+        "width": 1920,
+        "height": 1080,
+        "fps": "60/1",
+        "frames": 180,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "video_duration": 3.0,
+        "audio_duration": 3.0,
+        "freeze_or_black_over_1s": false,
+        "sampled_frame_times": [
+          0,
+          1.5,
+          2.95
+        ],
+        "sample_frame_sha256": {
+          "0": "4ba54fff3413395130c828512e8a16b11d582c8538357fe3ed3fdce911012c9f",
+          "1.5": "ab0094d0cdaa80c97e2b9fd299a682ac2b56041e6f6e1e593e1f92aa39b03f5c",
+          "2.95": "98c2b3b8e2ab19b87d9c5dd6623e62ca6c9ab2ce98b57862652c96a9f413b67d"
+        },
+        "sha256": "6599ee83c293f7c11c62e50e6df9a4d164e361aa95d8e83786728332c8f72444"
+      },
+      {
+        "format": "portrait",
+        "width": 1080,
+        "height": 1920,
+        "fps": "60/1",
+        "frames": 180,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "video_duration": 3.0,
+        "audio_duration": 3.0,
+        "freeze_or_black_over_1s": false,
+        "sampled_frame_times": [
+          0,
+          1.5,
+          2.95
+        ],
+        "sample_frame_sha256": {
+          "0": "700bc7e33a0dea63452f19ab135cd7ed9a94e6a07938f04a717ae875172b4096",
+          "1.5": "9cffa9da4ff03016c232a1149e6d0708d0ab992a5894822ada755bf3e4d27033",
+          "2.95": "92cf7fb8be1486f0f4a375c9ca5c0e90fddd3e3b383e4e67e2c576c17d6661ce"
+        },
+        "sha256": "530c9b83d2254b949536b74eedad97d5d6e018543141788b72f2a2d077278004"
+      },
+      {
+        "format": "canvas",
+        "width": 1920,
+        "height": 1080,
+        "fps": "60/1",
+        "frames": 180,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "video_duration": 3.0,
+        "audio_duration": 3.0,
+        "freeze_or_black_over_1s": false,
+        "sampled_frame_times": [
+          0.8,
+          1.5,
+          2.7
+        ],
+        "sample_frame_sha256": {
+          "0.8": "9bf7b723b46cb0bebd25feadbd7d3f8766321f5675ec8bfa606a07fb776a8ec3",
+          "1.5": "f32479f0b28b8ca14c64635531ba3f38be8e8c7b6e3dc665bb91f24ce51cfeed",
+          "2.7": "2a778fa2249ca06bdb2b983bb04fb23b103c8b83f9ad7ea659f585397cbad203"
+        },
+        "sha256": "a9a12246fe99f3fefa6f233d62a71e425b18613ca10d947c541ecbee183c2868"
+      }
+    ],
+    "individual_frames_reviewed": 9,
+    "unrelated_status_preserved": true
+  },
+  "elevenlabs": {
+    "model": "eleven_v4",
+    "model_api": {
+      "model_id": "eleven_v4",
+      "paid_generation_calls": 0,
+      "http_status": 200,
+      "can_do_text_to_speech": true,
+      "maximum_text_length_per_request": 100000,
+      "max_characters_request_subscribed_user": 100000
+    },
+    "official_settings_sha256": "35ec0e270a3d28bfe328de370216acd2fb1db32883faeda043d8ea3f23555457",
+    "settings_unchanged": true,
+    "production_chunking_unchanged": true,
+    "tts_generation_tested": false,
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "longform_speed": 1.0,
+    "clone_strength": "not implemented; not sent"
+  },
+  "regex_source_review": {
+    "versions": [
+      "2026.11.19",
+      "2026.11.25"
+    ],
+    "verified_sha256": true,
+    "changed_files": [
+      "PKG-INFO",
+      "changelog.txt",
+      "pyproject.toml",
+      "regex.egg-info/PKG-INFO",
+      "regex/_main.py",
+      "regex/_regex_core.py",
+      "regex/tests/test_regex.py",
+      "src/_regex.c"
+    ]
+  },
+  "paid_generations": 0,
+  "uploads": 0,
+  "completed_projects_modified": false,
+  "backups_and_local_evidence": "tmp/maintenance/2026-11-30",
+  "rollback_needed": false,
+  "limits": "Local 3-second diagnostics and existing 10-second alignment. No paid TTS, full-production or cloud-render verification."
+}
