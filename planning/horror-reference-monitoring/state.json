@@ -3,7 +3,7 @@
   "timezone": "Asia/Seoul",
   "baseline_report": "planning/2026-10-05-horror-reference-editing/analysis.ko.md",
   "baseline_scope": "YouTube public channel lists and player UI; visual sampling of opening, middle, and late frames",
-  "last_scheduled_run_at": "2026-11-30T01:00:44.402Z",
+  "last_scheduled_run_at": "2026-12-07T01:01:35.757Z",
   "reviewed_videos": [
     {
       "video_id": "LBTkwwxGfI8",
@@ -2090,6 +2090,427 @@
       "review_scope": "partial_visual_samples_only",
       "discovery_class": "new_upload",
       "report_path": "planning/horror-reference-monitoring/2026-11-30/report.ko.md"
+    },
+    {
+      "video_id": "Ndc9PVV1U1M",
+      "channel": "Mr. Nightmare",
+      "url": "https://www.youtube.com/watch?v=Ndc9PVV1U1M",
+      "title": "새집 공포 이야기 4편",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "2일 전",
+      "list_duration_label": "33:45",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "observation_window_started_at": "2026-12-07T10:01:35+09:00",
+      "duration_seconds": 2024.041,
+      "observed_segments": [
+        {
+          "at_seconds": 10,
+          "section": "초반",
+          "kind": "single_paused_frame",
+          "observation": "어두운 하늘 아래 차고·현관이 있는 단층 주택 외관. 중앙 일시정지/탐색 아이콘이 일부 가림.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1011.96095,
+          "section": "중반",
+          "kind": "single_paused_frame",
+          "observation": "빛이 켜진 창과 현관·차고를 포함한 야간 단층 주택 외관.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1016.96095,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "유사한 주택 외관과 따뜻한 창·현관의 빛.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1021.96095,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "같은 계열 외관·창·어두운 마당. 표본 사이 상태 반전은 미확인.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1614.13752,
+          "section": "후반 인접",
+          "kind": "single_paused_frame",
+          "observation": "울타리 안 잔디·야외 의자와 맞은편 이층 주택, 흐린 하늘.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1619.13752,
+          "section": "후반",
+          "kind": "single_paused_frame",
+          "observation": "유사한 뒷마당·울타리·맞은편 주택 구도.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        }
+      ],
+      "observation_method": "Chrome current listing DOM; keyboard seeks; visible screenshots plus read-only media duration/currentTime/readyState/paused/muted/ad-state checks",
+      "audio_review_scope": "not_listened",
+      "playback_content_verification": "79.121초 광고를 건너뛰고 원 영상 2024.041초 확인. 설명에는 재업로드와 첫 사연 추가 안내가 있으나 원본 콘텐츠와의 중복 범위는 대조하지 않음. 기록한 ID는 이전 미검토 ID.",
+      "chapter_source": "not_inspected",
+      "browser_overlay_limitations": "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+      "premise_in_one_line": "제목·정지 화면의 일반 장소/물건 축만 확인. 원작 전체 사건 미확인.",
+      "editing_findings": [
+        "밤 외관의 밝은 창과 어두운 마당, 후반 울타리·맞은편 집이라는 서로 다른 공간 정보가 보인다. 실제 같은 집·시간 이동·컷 전환 여부는 미확인.",
+        "인접 표본이 비슷하다는 이유로 정지 유지 시간·줌·컷 속도를 측정했다고 쓰지 않음."
+      ],
+      "adaptation_proposal": "기존 space_clue_action·local_darkness_texture와 출입구 기준물 후보 범위. 새로운 상태 변화나 시점 관계를 확인하지 못해 새 기법 후보를 추가하지 않음.",
+      "overlap_with_existing_projects": "기존 집·문턱·빛 중심 후보와 겹침. 원작 새집 사건·인물·결말을 독립 소재로 옮기지 않음.",
+      "limitations": [
+        "무음 정지 표본만 확인. 직접 청취·연속 재생·컷 속도·전환 길이는 미검증.",
+        "첫 발화 훅·전체 단서 공개 순서·정체·결말·실화 여부·원본 썸네일·Shorts 연결은 미확인.",
+        "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+        "인접 표본은 전환 탐색을 위한 개별 시각이며 정확한 편집점·연속 과정은 확인하지 못함."
+      ],
+      "review_status": "two_pass_review_complete_for_recorded_visual_samples_only",
+      "review_scope": "partial_visual_samples_only",
+      "discovery_class": "new_upload",
+      "report_path": "planning/horror-reference-monitoring/2026-12-07/report.ko.md"
+    },
+    {
+      "video_id": "VxAsNgXF6dw",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=VxAsNgXF6dw",
+      "title": "귀신을 웃게하는 남자",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "2시간 전",
+      "list_duration_label": "28:36",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "observation_window_started_at": "2026-12-07T10:01:35+09:00",
+      "duration_seconds": 1715.941,
+      "observed_segments": [
+        {
+          "at_seconds": 10,
+          "section": "초반",
+          "kind": "single_paused_frame",
+          "observation": "보라색 통로 배경의 안내문. 중앙 일시정지/탐색 아이콘과 제품 UI 일부 중첩.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 857.9571,
+          "section": "중반",
+          "kind": "single_paused_frame",
+          "observation": "식당처럼 보이는 배경의 푸른 옷 인물 상체 삽화, 오른쪽 출입구·의자.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 862.9571,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "유사한 인물 상체·벽 포스터·출입구 구도.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 867.9571,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "같은 계열 푸른 옷 인물과 식당 배경. 입 형태 차이가 있으나 실제 립싱크는 미확인.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1367.73136,
+          "section": "후반 인접",
+          "kind": "single_paused_frame",
+          "observation": "아이가 성인으로 보이는 인물의 바지를 두 팔로 감싼 삽화. 성인 상체는 화면 위쪽 밖.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1372.73136,
+          "section": "후반",
+          "kind": "single_paused_frame",
+          "observation": "유사한 아이·바지 접촉 구도. 아이의 정체나 초자연성은 미확인.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        }
+      ],
+      "observation_method": "Chrome current listing DOM; keyboard seeks; visible screenshots plus read-only media duration/currentTime/readyState/paused/muted/ad-state checks",
+      "audio_review_scope": "not_listened",
+      "playback_content_verification": "29.061초 광고와 1/2 표기를 확인하고 건너뛴 뒤 원 영상 1715.941초로 복귀 확인. 최종 표본은 모두 원 영상·광고 false.",
+      "chapter_source": "not_inspected",
+      "browser_overlay_limitations": "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+      "premise_in_one_line": "제목·정지 화면의 일반 장소/물건 축만 확인. 원작 전체 사건 미확인.",
+      "editing_findings": [
+        "중반 인물 상체와 후반 신체·옷 접촉의 근접 정보 차이가 보인다. 동일 인물·행동 인과나 실제 접근 과정을 확인하지 않음.",
+        "제목의 귀신과 화면 속 아이를 동일 존재로 단정하지 않음."
+      ],
+      "adaptation_proposal": "접촉 가독성은 기존 space_clue_action 범위, 유사 배치의 국소 형태 차이는 기존 fixed-line-contact-change 후보와 겹침. 새 후보를 만들 근거 부족.",
+      "overlap_with_existing_projects": "기존 소매·손목 접촉 이야기와 정보 범위가 겹침. 원작 아이·귀신·사연·결말을 복제하지 않음.",
+      "limitations": [
+        "무음 정지 표본만 확인. 직접 청취·연속 재생·컷 속도·전환 길이는 미검증.",
+        "첫 발화 훅·전체 단서 공개 순서·정체·결말·실화 여부·원본 썸네일·Shorts 연결은 미확인.",
+        "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+        "인접 표본은 전환 탐색을 위한 개별 시각이며 정확한 편집점·연속 과정은 확인하지 못함."
+      ],
+      "review_status": "two_pass_review_complete_for_recorded_visual_samples_only",
+      "review_scope": "partial_visual_samples_only",
+      "discovery_class": "new_upload",
+      "report_path": "planning/horror-reference-monitoring/2026-12-07/report.ko.md"
+    },
+    {
+      "video_id": "nEpQ50ospfQ",
+      "channel": "왓섭! 공포라디오",
+      "url": "https://www.youtube.com/watch?v=nEpQ50ospfQ",
+      "title": "저승행",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3시간 전",
+      "list_duration_label": "28:30",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "observation_window_started_at": "2026-12-07T10:01:35+09:00",
+      "duration_seconds": 1710.041,
+      "observed_segments": [
+        {
+          "at_seconds": 10,
+          "section": "초반",
+          "kind": "single_paused_frame",
+          "observation": "진행자와 오른쪽 채팅, 어두운 실내 배경과 창작물 안내문. 중앙 제어 아이콘 일부 중첩.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 855,
+          "section": "중반",
+          "kind": "single_paused_frame",
+          "observation": "줄이 있는 종이를 두 손으로 든 전경과 기둥·불빛이 있는 넓은 실내 배경.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 860,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "유사한 종이 테두리·손·실내 배경. 종이의 짧은 글자 면이 크게 보임.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 865,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "같은 계열 종이·두 손 구도. 종이 안 내용과 바깥 공간이 구별됨.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1363,
+          "section": "후반 인접",
+          "kind": "single_paused_frame",
+          "observation": "금속 설비와 천이 덮인 물체 옆, 흰 옷 인물과 고개를 숙인 인물 삽화.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 1368,
+          "section": "후반",
+          "kind": "single_paused_frame",
+          "observation": "유사한 실내·두 인물과 왼쪽 가장자리의 다른 인물 일부.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        }
+      ],
+      "observation_method": "Chrome current listing DOM; keyboard seeks; visible screenshots plus read-only media duration/currentTime/readyState/paused/muted/ad-state checks",
+      "audio_review_scope": "not_listened",
+      "playback_content_verification": "24.821초 광고와 1/2 표기를 확인하고 건너뛰기 후 일반 플레이어 1710.041초 원 영상 확인. 목록 회원 배지 없음·채널 가입 버튼이 있는 일반 접근이며 이전 제외 기록 보존.",
+      "chapter_source": "not_inspected",
+      "browser_overlay_limitations": "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+      "premise_in_one_line": "제목·정지 화면의 일반 장소/물건 축만 확인. 원작 전체 사건 미확인.",
+      "editing_findings": [
+        "중반은 손·종이 테두리·안쪽 글자와 바깥 실내가 구분된다. 실제 글자 공개 순서·종이 움직임·전체 내용은 미확인.",
+        "후반 인물들의 높이와 자세 차이는 보이나 실제 대화·권력 관계·컷 방식은 미확인."
+      ],
+      "adaptation_proposal": "기존 artifact-border-context와 foreground_depth 범위. 인물 높이 대비도 기존 카메라 높이 후보·공간 구도에 포함되어 새 항목으로 추가하지 않음.",
+      "overlap_with_existing_projects": "031 사진 단서 및 기존 판화 후보와 종이/기록물 축이 겹침. 원작 저승·배우자·살인 여부·거래·결말을 새 이야기로 옮기지 않음.",
+      "limitations": [
+        "무음 정지 표본만 확인. 직접 청취·연속 재생·컷 속도·전환 길이는 미검증.",
+        "첫 발화 훅·전체 단서 공개 순서·정체·결말·실화 여부·원본 썸네일·Shorts 연결은 미확인.",
+        "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+        "인접 표본은 전환 탐색을 위한 개별 시각이며 정확한 편집점·연속 과정은 확인하지 못함."
+      ],
+      "review_status": "two_pass_review_complete_for_recorded_visual_samples_only",
+      "review_scope": "partial_visual_samples_only",
+      "discovery_class": "became_public",
+      "report_path": "planning/horror-reference-monitoring/2026-12-07/report.ko.md",
+      "prior_exclusion_record": {
+        "video_id": "nEpQ50ospfQ",
+        "channel": "왓섭! 공포라디오",
+        "url": "https://www.youtube.com/watch?v=nEpQ50ospfQ",
+        "title": "저승행",
+        "title_recording": "concise identification from current listing; not full heading",
+        "publication_label": "1일 전",
+        "list_duration_label": "28분",
+        "checked_at": "2026-11-23T10:06:09+09:00",
+        "status": "members_first",
+        "discovered_at": "2026-11-23T10:06:09+09:00",
+        "review_status": "listing_only_not_analyzed",
+        "reason": "회원 우선 공개 배지"
+      }
+    },
+    {
+      "video_id": "LVGwQavoeto",
+      "channel": "괴들남 공포이야기",
+      "url": "https://www.youtube.com/watch?v=LVGwQavoeto",
+      "title": "알박기 실종 사건",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "1시간 전",
+      "list_duration_label": "16:47",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "observation_window_started_at": "2026-12-07T10:01:35+09:00",
+      "duration_seconds": 1006.221,
+      "observed_segments": [
+        {
+          "at_seconds": 10,
+          "section": "초반",
+          "kind": "single_paused_frame",
+          "observation": "중앙 진행자와 도서 소개·연락 UI. 중앙 일시정지/탐색 아이콘 일부 중첩.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 503.1,
+          "section": "중반",
+          "kind": "single_paused_frame",
+          "observation": "등을 보이는 검은 옷 인물 전경, 왼쪽 파란 트럭과 낡은 주택 외관.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 508.1,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "유사한 인물 전경·트럭·주택 구도.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 513.1,
+          "section": "중반 인접",
+          "kind": "single_paused_frame",
+          "observation": "같은 계열 배치. 하단 자막·오버레이는 원본 편집 근거에서 제외.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 799.96,
+          "section": "후반 인접",
+          "kind": "single_paused_frame",
+          "observation": "전경 인물을 마주 보는 안경 쓴 인물이 종이를 들고 있는 삽화, 뒤에는 주택 외관.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        },
+        {
+          "at_seconds": 804.96,
+          "section": "후반",
+          "kind": "single_paused_frame",
+          "observation": "유사한 두 인물의 앞뒤 배치와 얼굴 윤곽이 인쇄된 종이.",
+          "visible_scope": "narrow Chrome viewport; control icon and subtitle/extension overlay limits recorded",
+          "ready_state": 4,
+          "paused": true,
+          "muted": true,
+          "advertisement": false
+        }
+      ],
+      "observation_method": "Chrome current listing DOM; keyboard seeks; visible screenshots plus read-only media duration/currentTime/readyState/paused/muted/ad-state checks",
+      "audio_review_scope": "not_listened",
+      "playback_content_verification": "원 영상 1006.221초·광고 false 확인. 목록 16:47과 1초 미만 차이이며 플레이어 실제 길이를 기준으로 기록. 이 탭에서 광고 건너뛰기 조작은 하지 않음.",
+      "chapter_source": "not_inspected",
+      "browser_overlay_limitations": "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+      "premise_in_one_line": "제목·정지 화면의 일반 장소/물건 축만 확인. 원작 전체 사건 미확인.",
+      "editing_findings": [
+        "중반 트럭·주택과 등 보이는 인물, 후반 마주 보는 인물·종이라는 시각 정보 차이가 있다. 동일 장소·같은 인물·정확한 전환은 미확인."
+      ],
+      "adaptation_proposal": "foreground_depth 및 기록물 테두리 후보의 범위. 원본 범죄·실종 주장은 사실로 확인하지 않았고 새 소재로 옮기지 않음.",
+      "overlap_with_existing_projects": "기존 전경 가림·물건 근접과 겹치며 신규 적용 조건을 확인하지 못함.",
+      "limitations": [
+        "무음 정지 표본만 확인. 직접 청취·연속 재생·컷 속도·전환 길이는 미검증.",
+        "첫 발화 훅·전체 단서 공개 순서·정체·결말·실화 여부·원본 썸네일·Shorts 연결은 미확인.",
+        "좁은 Chrome 창의 플레이어 표본. 초반 중앙 제어 아이콘, 자막·번역·제품 UI가 일부를 가림. UI와 출처 미확인 자막은 원본 편집으로 귀속하지 않음.",
+        "인접 표본은 전환 탐색을 위한 개별 시각이며 정확한 편집점·연속 과정은 확인하지 못함."
+      ],
+      "review_status": "two_pass_review_complete_for_recorded_visual_samples_only",
+      "review_scope": "partial_visual_samples_only",
+      "discovery_class": "new_upload",
+      "report_path": "planning/horror-reference-monitoring/2026-12-07/report.ko.md"
     }
   ],
   "pending_videos": [
@@ -3142,6 +3563,174 @@
       "status": "pending",
       "discovered_at": "2026-11-30T10:07:38+09:00",
       "reason": "최근 공개 목록만 확인. 이번 회차 채널별 1편 표본 외 내용 대기; 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "SxQO7PMZoyg",
+      "channel": "Mr. Nightmare",
+      "url": "https://www.youtube.com/watch?v=SxQO7PMZoyg",
+      "title": "침실 공포 이야기 3편",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3일 전",
+      "list_duration_label": "24:14",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "YMK6ooLVLq0",
+      "channel": "Mr. Nightmare",
+      "url": "https://www.youtube.com/watch?v=YMK6ooLVLq0",
+      "title": "공포 이야기 4편",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "5일 전",
+      "list_duration_label": "23:21",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "qLnQHZB_LNc",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=qLnQHZB_LNc",
+      "title": "무법 지대",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "2일 전",
+      "list_duration_label": "46:03",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "kMT1iBZ_oKk",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=kMT1iBZ_oKk",
+      "title": "품앗이 공사",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3일 전",
+      "list_duration_label": "59:49",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "FLNAsJtd4HE",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=FLNAsJtd4HE",
+      "title": "약손 전도사",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "4일 전",
+      "list_duration_label": "49:47",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "lgRKwzOx0ZU",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=lgRKwzOx0ZU",
+      "title": "모기녀",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "5일 전",
+      "list_duration_label": "46:08",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "zmBtNM9KxJE",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=zmBtNM9KxJE",
+      "title": "악질 친구의 소름끼치는 선물",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "6일 전",
+      "list_duration_label": "32:27",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "mLaksrqym2s",
+      "channel": "왓섭! 공포라디오",
+      "url": "https://www.youtube.com/watch?v=mLaksrqym2s",
+      "title": "우리 춘천 이모 10화 - 캠핑",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "2일 전",
+      "list_duration_label": "15:05",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "Zi5yhEtFW3c",
+      "channel": "왓섭! 공포라디오",
+      "url": "https://www.youtube.com/watch?v=Zi5yhEtFW3c",
+      "title": "한국 괴담록 낭독회",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3일 전",
+      "list_duration_label": "51:36",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님. 낭독회/괴담록이라는 제목만으로 대형 합본을 확정하지 않음.",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "qcsc-mW2Ucw",
+      "channel": "왓섭! 공포라디오",
+      "url": "https://www.youtube.com/watch?v=qcsc-mW2Ucw",
+      "title": "집과 죽음을 지키는 개, 두 아롱이",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "5일 전",
+      "list_duration_label": "17:30",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "public_listing_player_unverified",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 목록 회원 배지 없음. 일반 플레이어 접근·내용 검토 미실행.",
+      "review_status": "listing_only_not_analyzed",
+      "prior_exclusion_record": {
+        "video_id": "qcsc-mW2Ucw",
+        "channel": "왓섭! 공포라디오",
+        "url": "https://www.youtube.com/watch?v=qcsc-mW2Ucw",
+        "title": "집과 죽음을 지키는 개, 두 아롱이",
+        "title_recording": "concise identification from current listing; not full heading",
+        "publication_label": "3일 전",
+        "list_duration_label": "17분",
+        "checked_at": "2026-11-23T10:06:09+09:00",
+        "status": "members_first",
+        "discovered_at": "2026-11-23T10:06:09+09:00",
+        "review_status": "listing_only_not_analyzed",
+        "reason": "회원 우선 공개 배지"
+      }
+    },
+    {
+      "video_id": "LwD3yPKJEg4",
+      "channel": "괴들남 공포이야기",
+      "url": "https://www.youtube.com/watch?v=LwD3yPKJEg4",
+      "title": "연애 후폭풍 사건",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3일 전",
+      "list_duration_label": "17:54",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "pending",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "최근 공개 목록만 확인; 이번 채널별 1편 표본 외 내용은 대기. 상한 소진 아님.",
       "review_status": "listing_only_not_analyzed"
     }
   ],
@@ -5210,9 +5799,417 @@
       ],
       "browser_cleanup": "Four own research tabs closed; user tabs preserved.",
       "follow_up": "기존 13개와 새 기록물 면 구별 후보 1개를 다음 제작 요청의 브리프·편집 계획에서 내용·스타일에 맞을 때만 출처와 함께 검토. 감시만으로 제작 시작하지 않음."
+    },
+    {
+      "run_id": "2026-12-07-weekly-01",
+      "triggered_at": "2026-12-07T01:01:35.757Z",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "report_path": "planning/horror-reference-monitoring/2026-12-07/report.ko.md",
+      "status": "partial_visual_review_complete_no_new_distinct_candidate",
+      "result": "Four public videos, 24 decoded paused samples; observations overlap existing seven techniques and fourteen candidates; idea library unchanged.",
+      "reviewed_video_ids": [
+        "Ndc9PVV1U1M",
+        "VxAsNgXF6dw",
+        "nEpQ50ospfQ",
+        "LVGwQavoeto"
+      ],
+      "detailed_review_counts": {
+        "Mr. Nightmare": 1,
+        "돌비공포라디오": 1,
+        "왓섭! 공포라디오": 1,
+        "괴들남 공포이야기": 1
+      },
+      "pending_count": 85,
+      "excluded_count": 33,
+      "audio_review_scope": "not_listened",
+      "content_review_completed": false,
+      "recorded_visual_sample_review_completed": true,
+      "observed_sample_count": 24,
+      "unready_seek_checks_excluded": [
+        {
+          "video_id": "Ndc9PVV1U1M",
+          "at_seconds": 1011.96095,
+          "ready_state": 1,
+          "action": "waited for normal readiness and recorded only readyState 4 screenshot"
+        },
+        {
+          "video_id": "nEpQ50ospfQ",
+          "at_seconds": 855,
+          "ready_state": 1,
+          "action": "waited for normal readiness and recorded only readyState 4 screenshot"
+        },
+        {
+          "video_id": "LVGwQavoeto",
+          "at_seconds": 503.1,
+          "ready_state": 1,
+          "action": "waited for normal readiness and recorded only readyState 4 screenshot"
+        }
+      ],
+      "listing_scope": {
+        "Mr. Nightmare": 7,
+        "돌비공포라디오": 8,
+        "왓섭! 공포라디오": 8,
+        "괴들남 공포이야기": 6
+      },
+      "listing_observations": [
+        {
+          "video_id": "Ndc9PVV1U1M",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=Ndc9PVV1U1M",
+          "title": "새집 공포 이야기 4편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "2일 전",
+          "list_duration_label": "33:45",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "review"
+        },
+        {
+          "video_id": "l16Z6tZPCWc",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=l16Z6tZPCWc",
+          "title": "보너스 공포 이야기 3편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "2일 전",
+          "list_duration_label": "18:50",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "members"
+        },
+        {
+          "video_id": "_0OWZ-sSLqo",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=_0OWZ-sSLqo",
+          "title": "공포 이야기 4편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3일 전",
+          "list_duration_label": "25:17",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "members"
+        },
+        {
+          "video_id": "SxQO7PMZoyg",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=SxQO7PMZoyg",
+          "title": "침실 공포 이야기 3편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3일 전",
+          "list_duration_label": "24:14",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "YMK6ooLVLq0",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=YMK6ooLVLq0",
+          "title": "공포 이야기 4편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "5일 전",
+          "list_duration_label": "23:21",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "BmyGu9s0Pls",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=BmyGu9s0Pls",
+          "title": "등산 공포 이야기 3편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "9일 전",
+          "list_duration_label": "27:30",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "already_reviewed"
+        },
+        {
+          "video_id": "dHQn6ENaHH8",
+          "channel": "Mr. Nightmare",
+          "url": "https://www.youtube.com/watch?v=dHQn6ENaHH8",
+          "title": "추수감사절 공포 이야기 3편",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "13일 전",
+          "list_duration_label": "21:33",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "VxAsNgXF6dw",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=VxAsNgXF6dw",
+          "title": "귀신을 웃게하는 남자",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "2시간 전",
+          "list_duration_label": "28:36",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "review"
+        },
+        {
+          "video_id": "qtmiIljyIcs",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=qtmiIljyIcs",
+          "title": "사람 먹는 귀신 괴담 모음",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "1일 전",
+          "list_duration_label": "2:24:34",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "compilation"
+        },
+        {
+          "video_id": "qLnQHZB_LNc",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=qLnQHZB_LNc",
+          "title": "무법 지대",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "2일 전",
+          "list_duration_label": "46:03",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "kMT1iBZ_oKk",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=kMT1iBZ_oKk",
+          "title": "품앗이 공사",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3일 전",
+          "list_duration_label": "59:49",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "FLNAsJtd4HE",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=FLNAsJtd4HE",
+          "title": "약손 전도사",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "4일 전",
+          "list_duration_label": "49:47",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "lgRKwzOx0ZU",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=lgRKwzOx0ZU",
+          "title": "모기녀",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "5일 전",
+          "list_duration_label": "46:08",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "zmBtNM9KxJE",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=zmBtNM9KxJE",
+          "title": "악질 친구의 소름끼치는 선물",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "6일 전",
+          "list_duration_label": "32:27",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "n0LaC9yU-7Y",
+          "channel": "돌비공포라디오",
+          "url": "https://www.youtube.com/watch?v=n0LaC9yU-7Y",
+          "title": "롤렉스 아저씨",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "7일 전",
+          "list_duration_label": "1:01:42",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "already_reviewed"
+        },
+        {
+          "video_id": "nEpQ50ospfQ",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=nEpQ50ospfQ",
+          "title": "저승행",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3시간 전",
+          "list_duration_label": "28:30",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "review"
+        },
+        {
+          "video_id": "oXpE9PLQtuY",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=oXpE9PLQtuY",
+          "title": "고양이와 남자",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "14시간 전",
+          "list_duration_label": "33:08",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "members_first"
+        },
+        {
+          "video_id": "mLaksrqym2s",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=mLaksrqym2s",
+          "title": "우리 춘천 이모 10화 - 캠핑",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "2일 전",
+          "list_duration_label": "15:05",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "Zi5yhEtFW3c",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=Zi5yhEtFW3c",
+          "title": "한국 괴담록 낭독회",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3일 전",
+          "list_duration_label": "51:36",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "Q4GxYckkaBY",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=Q4GxYckkaBY",
+          "title": "치악산에서 생긴 일",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3일 전",
+          "list_duration_label": "31:58",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "members_first"
+        },
+        {
+          "video_id": "qcsc-mW2Ucw",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=qcsc-mW2Ucw",
+          "title": "집과 죽음을 지키는 개, 두 아롱이",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "5일 전",
+          "list_duration_label": "17:30",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "badge_removed"
+        },
+        {
+          "video_id": "mPjMCiH5-Qo",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=mPjMCiH5-Qo",
+          "title": "귀신을 사고 팔다",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "7일 전",
+          "list_duration_label": "27:30",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "already_reviewed"
+        },
+        {
+          "video_id": "B6E4UgCdsmw",
+          "channel": "왓섭! 공포라디오",
+          "url": "https://www.youtube.com/watch?v=B6E4UgCdsmw",
+          "title": "우리 춘천 이모 09화 - 견귀",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "9일 전",
+          "list_duration_label": "14:50",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "LVGwQavoeto",
+          "channel": "괴들남 공포이야기",
+          "url": "https://www.youtube.com/watch?v=LVGwQavoeto",
+          "title": "알박기 실종 사건",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "1시간 전",
+          "list_duration_label": "16:47",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "review"
+        },
+        {
+          "video_id": "LwD3yPKJEg4",
+          "channel": "괴들남 공포이야기",
+          "url": "https://www.youtube.com/watch?v=LwD3yPKJEg4",
+          "title": "연애 후폭풍 사건",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "3일 전",
+          "list_duration_label": "17:54",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "js9sRlzM-Ow",
+          "channel": "괴들남 공포이야기",
+          "url": "https://www.youtube.com/watch?v=js9sRlzM-Ow",
+          "title": "유흥가 실화 괴담 모음",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "7일 전",
+          "list_duration_label": "1:16:39",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "compilation"
+        },
+        {
+          "video_id": "bSayqJQT9ro",
+          "channel": "괴들남 공포이야기",
+          "url": "https://www.youtube.com/watch?v=bSayqJQT9ro",
+          "title": "괴산군 귀농 사건",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "9일 전",
+          "list_duration_label": "19:31",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "already_reviewed"
+        },
+        {
+          "video_id": "E7FJ1MZITSo",
+          "channel": "괴들남 공포이야기",
+          "url": "https://www.youtube.com/watch?v=E7FJ1MZITSo",
+          "title": "제주도 해녀 체험 사건",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "13일 전",
+          "list_duration_label": "12:19",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "public"
+        },
+        {
+          "video_id": "Ble0-9d69Gw",
+          "channel": "괴들남 공포이야기",
+          "url": "https://www.youtube.com/watch?v=Ble0-9d69Gw",
+          "title": "달서구 종합병원",
+          "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+          "publication_label": "2주 전",
+          "list_duration_label": "13:45",
+          "checked_at": "2026-12-07T10:07:27+09:00",
+          "status": "already_reviewed"
+        }
+      ],
+      "new_pending_video_ids": [
+        "SxQO7PMZoyg",
+        "YMK6ooLVLq0",
+        "qLnQHZB_LNc",
+        "kMT1iBZ_oKk",
+        "FLNAsJtd4HE",
+        "lgRKwzOx0ZU",
+        "zmBtNM9KxJE",
+        "mLaksrqym2s",
+        "Zi5yhEtFW3c",
+        "LwD3yPKJEg4"
+      ],
+      "listing_public_status_recheck_ids": [
+        "qcsc-mW2Ucw"
+      ],
+      "new_excluded_video_ids": [
+        "l16Z6tZPCWc",
+        "_0OWZ-sSLqo",
+        "qtmiIljyIcs",
+        "oXpE9PLQtuY",
+        "Q4GxYckkaBY"
+      ],
+      "new_candidate_ids": [],
+      "access_attempts": [
+        {
+          "method": "web.open",
+          "result": "돌비·괴들남·Mr 오래된 푸터, 왓섭 접근 불가. 최신 목록 근거에서 제외."
+        },
+        {
+          "method": "Chrome current listing and keyboard-seek screenshots",
+          "result": "최근 목록 29개, 미검토 4편의 준비된 정지 표본 24개 확인. 광고와 UI 오버레이는 근거에서 제외."
+        }
+      ],
+      "browser_cleanup": "Four own research tabs closed; user tabs preserved.",
+      "follow_up": "기존 14개 후보 유지. 다음 제작 요청 때 최신 보고서·아이디어를 읽고 이야기·선택 스타일·모바일 가독성에 맞는 것만 출처와 이유를 브리프/편집 계획에 연결. 감시만으로 제작 시작하지 않음."
     }
   ],
-  "latest_report": "planning/horror-reference-monitoring/2026-11-30/report.ko.md",
+  "latest_report": "planning/horror-reference-monitoring/2026-12-07/report.ko.md",
   "excluded_videos": [
     {
       "video_id": "v40aTNt0lqc",
@@ -5473,20 +6470,6 @@
       "reason": "목록의 모음/통합본 표기와 1시간 이상 길이"
     },
     {
-      "video_id": "nEpQ50ospfQ",
-      "channel": "왓섭! 공포라디오",
-      "url": "https://www.youtube.com/watch?v=nEpQ50ospfQ",
-      "title": "저승행",
-      "title_recording": "concise identification from current listing; not full heading",
-      "publication_label": "1일 전",
-      "list_duration_label": "28분",
-      "checked_at": "2026-11-23T10:06:09+09:00",
-      "status": "members_first",
-      "discovered_at": "2026-11-23T10:06:09+09:00",
-      "review_status": "listing_only_not_analyzed",
-      "reason": "회원 우선 공개 배지"
-    },
-    {
       "video_id": "vgtuiKTlYxA",
       "channel": "왓섭! 공포라디오",
       "url": "https://www.youtube.com/watch?v=vgtuiKTlYxA",
@@ -5499,20 +6482,6 @@
       "discovered_at": "2026-11-23T10:06:09+09:00",
       "review_status": "listing_only_not_analyzed",
       "reason": "목록의 모음/통합본 표기와 1시간 이상 길이"
-    },
-    {
-      "video_id": "qcsc-mW2Ucw",
-      "channel": "왓섭! 공포라디오",
-      "url": "https://www.youtube.com/watch?v=qcsc-mW2Ucw",
-      "title": "집과 죽음을 지키는 개, 두 아롱이",
-      "title_recording": "concise identification from current listing; not full heading",
-      "publication_label": "3일 전",
-      "list_duration_label": "17분",
-      "checked_at": "2026-11-23T10:06:09+09:00",
-      "status": "members_first",
-      "discovered_at": "2026-11-23T10:06:09+09:00",
-      "review_status": "listing_only_not_analyzed",
-      "reason": "회원 우선 공개 배지"
     },
     {
       "video_id": "n9A8Jgu8ZW0",
@@ -5611,8 +6580,78 @@
       "discovered_at": "2026-11-30T10:07:38+09:00",
       "reason": "목록의 명시적 모음/통합본 표기; 단일 사연 상세 검토 대상에서 제외",
       "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "l16Z6tZPCWc",
+      "channel": "Mr. Nightmare",
+      "url": "https://www.youtube.com/watch?v=l16Z6tZPCWc",
+      "title": "보너스 공포 이야기 3편",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "2일 전",
+      "list_duration_label": "18:50",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "members",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "회원 전용 배지",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "_0OWZ-sSLqo",
+      "channel": "Mr. Nightmare",
+      "url": "https://www.youtube.com/watch?v=_0OWZ-sSLqo",
+      "title": "공포 이야기 4편",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3일 전",
+      "list_duration_label": "25:17",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "members",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "회원 전용 배지",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "qtmiIljyIcs",
+      "channel": "돌비공포라디오",
+      "url": "https://www.youtube.com/watch?v=qtmiIljyIcs",
+      "title": "사람 먹는 귀신 괴담 모음",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "1일 전",
+      "list_duration_label": "2:24:34",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "compilation",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "명시적인 모음 표기와 2시간 이상 길이",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "oXpE9PLQtuY",
+      "channel": "왓섭! 공포라디오",
+      "url": "https://www.youtube.com/watch?v=oXpE9PLQtuY",
+      "title": "고양이와 남자",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "14시간 전",
+      "list_duration_label": "33:08",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "members_first",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "회원 우선 공개 배지",
+      "review_status": "listing_only_not_analyzed"
+    },
+    {
+      "video_id": "Q4GxYckkaBY",
+      "channel": "왓섭! 공포라디오",
+      "url": "https://www.youtube.com/watch?v=Q4GxYckkaBY",
+      "title": "치악산에서 생긴 일",
+      "title_recording": "concise identification from current visible listing; Korean translations for English titles, not exact full heading",
+      "publication_label": "3일 전",
+      "list_duration_label": "31:58",
+      "checked_at": "2026-12-07T10:07:27+09:00",
+      "status": "members_first",
+      "discovered_at": "2026-12-07T10:07:27+09:00",
+      "reason": "회원 우선 공개 배지",
+      "review_status": "listing_only_not_analyzed"
     }
   ],
-  "latest_successful_content_report": "planning/horror-reference-monitoring/2026-11-30/report.ko.md",
+  "latest_successful_content_report": "planning/horror-reference-monitoring/2026-12-07/report.ko.md",
   "pending_channel_checks": []
 }
