@@ -1,17 +1,17 @@
-# Verified on Python 3.14.10 / macOS arm64, 2026-11-30.
+# Verified on Python 3.14.10 / macOS arm64, 2026-12-07.
 # Runtime and development packages; install with uv pip sync.
 anyio==4.16.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
 click==8.5.1
-filelock==4.3.2
+filelock==4.3.3
 fsspec==2026.9.0
 h11==0.16.0
 hf-xet==1.8.0
-httpcore2==2.16.2
-httpx2==2.16.2
-huggingface-hub==2.5.0
-idna==3.20
+httpcore2==2.18.0
+httpx2==2.18.0
+huggingface-hub==2.6.0
+idna==3.21
 iniconfig==2.3.1
 jinja2==3.1.6
 llvmlite==0.50.0
@@ -32,7 +32,7 @@ pygments==2.21.0
 pytest==9.2.0
 python-dotenv==1.2.4
 pyyaml==6.0.4
-regex==2026.11.25
+regex==2026.12.6
 requests==2.34.2
 scipy==1.18.1
 setuptools==84.2.1

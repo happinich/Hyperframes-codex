@@ -6,10 +6,10 @@
 
 Python 3.14.10와 프로젝트 전용 `.venv`를 사용합니다.
 
-현재 검증된 제작 환경은 Hyperframes 0.9.107, Node.js 22.23.5,
-FFmpeg 9.1, uv 0.13.10입니다. [2026-11-30 주간 점검 기록](docs/reviews/2026-11-30-toolchain-update.md)에 적용 버전과 검증 결과를 보관합니다.
+현재 검증된 제작 환경은 Hyperframes 0.10.17, Node.js 22.23.5,
+FFmpeg 9.1, uv 0.13.13입니다. [2026-12-07 주간 점검 기록](docs/reviews/2026-12-07-toolchain-update.md)에 적용 버전과 검증 결과를 보관합니다.
 
-Hyperframes는 검증된 잠금 파일로 설치하며, 적용 후 npm audit는 0건입니다. Node 22는 Homebrew에서 deprecated로 표시되며 공식 지원은 2027-04-30까지입니다. 메이저 변경은 별도 검토합니다.
+Hyperframes 0.10은 Node.js 22.19 이상을 요구합니다. 기존 22.23.5를 유지합니다. 검증된 잠금 파일로 설치하며, 적용 후 npm audit는 0건입니다. Node 22는 Homebrew에서 deprecated로 표시되며 공식 지원은 2027-04-30까지입니다. 메이저 변경은 별도 검토합니다.
 
 ```bash
 uv venv --python 3.14.10 .venv
