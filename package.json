@@ -8,7 +8,7 @@
     "hf:lint": "hyperframes lint"
   },
   "dependencies": {
-    "canvas": "3.2.3",
-    "hyperframes": "0.10.17"
+    "canvas": "3.2.5",
+    "hyperframes": "0.10.42"
   }
 }
