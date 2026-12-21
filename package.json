@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "canvas": "3.2.5",
-    "hyperframes": "0.10.42"
+    "hyperframes": "0.10.58"
   }
 }

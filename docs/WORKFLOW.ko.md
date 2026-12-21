@@ -75,19 +75,18 @@ source .venv/bin/activate
 
 Python 명령은 `.venv/bin/python`으로 실행합니다. 이 프로젝트의 Python은 3.14.11이며 macOS 개발 도구의 `/usr/bin/python3`와 분리합니다.
 
-2026-12-14 검증 환경은 Hyperframes `0.10.42`, Node.js `22.24.0`,
-FFmpeg/ffprobe `9.1`, uv `0.13.15`입니다. uv 0.13의 기본 다운로드
-대상은 Python 3.15이므로 이 저장소에서는 위 명령의 `--python 3.14.11`과
-`.python-version`을 같은 버전으로 고정합니다. Python 전체 설치 버전은
-`requirements.lock`으로 재현합니다. MLX·mlx-metal은 `0.32.5`, mlx-whisper는
-`0.4.3`입니다. 주간 점검에서는 uv 검사와 별도로 패키지 메타데이터의 Python 상·하한 및
-활성 의존 범위를 대조합니다.
+2026-12-21 검증 환경은 Hyperframes `0.10.58`, Node.js `22.24.0`,
+FFmpeg/ffprobe `9.1`, uv `0.14.0`입니다. Python은 `--python 3.14.11`과
+`.python-version`으로 고정하고 `requirements.lock`에서 전체 패키지를 설치합니다.
+MLX·mlx-metal은 `0.33.0`, mlx-whisper는 `0.4.3`입니다. uv 0.14는 macOS 시스템
+인증서를 기본으로 사용하며 PyPI의 파일 크기와 ZIP 구조를 검증합니다.
+주간 점검에서는 uv 검사와 패키지 메타데이터의 Python 버전 및 의존 범위를 대조합니다.
 주간 점검에서는 제작·설치 실행 여부와
 Git 상태를 먼저 확인하고, 격리 환경 검증 뒤 호환되는 안정 버전만 적용합니다.
 자세한 버전, 보안 검사 및 렌더 결과는
-[2026-12-14 점검 기록](reviews/2026-12-14-toolchain-update.md)을 참고합니다.
+[2026-12-21 점검 기록](reviews/2026-12-21-toolchain-update.md)을 참고합니다.
 Hyperframes 0.10은 Node.js `22.19.0` 이상을 요구하므로 보안 릴리스 `22.24.0`이 조건을 충족합니다.
-Hyperframes `0.10.42`를
+Hyperframes `0.10.58`를
 격리 설치·렌더와 npm audit 0건 확인 후 고정했습니다. 새 lint가 로컬 글꼴만 쓰는
 컴포지션에 경고를 표시할 수 있습니다. 다른 머신이나 클라우드에서 렌더할 프로젝트는
 배포 가능한 글꼴 파일을 자산으로 포함하고 해당 환경에서 글자를 확인합니다. Node 22는 Homebrew에서
