@@ -971,6 +971,108 @@
         "정지 화면의 구도만 근거. 원본 모션·전환·오디오·효과·전체 사건 미검증.",
         "후보이며 기본값·실제 구현·출력 검수 완료로 표시하지 않음."
       ]
+    },
+    {
+      "id": "2026-12-21-object-marker-opposite-angle",
+      "kind": "editing_candidate",
+      "label_ko": "같은 물건의 표식을 유지하며 반대편 단서 보여주기",
+      "sources": [
+        {
+          "video_id": "NJMYfoKoCXU",
+          "url": "https://www.youtube.com/watch?v=NJMYfoKoCXU",
+          "sample_seconds": [
+            1429.161066,
+            1434.161066,
+            1439.161066
+          ],
+          "scope": "muted_paused_visual_frames_only"
+        }
+      ],
+      "observation": "후반의 앞·옆면, 두 방향이 겹친 화면, 뒷면에 노란 차체와 눈이 반복된다. 동일한 색이 방향 전후의 공통 기준이 된다. 세 시각 사이 실제 컷 길이와 연속 동작 확인 범위는 미측정.",
+      "proposal": "정상 상태가 읽히는 앞쪽과 새 단서가 있는 맞은편을 서로 다른 카메라 위치에서 구성한다. 큰 색 띠 또는 재료 경계 하나를 두 컷에 유지한다. 자산 검수에서 필요성이 확인될 때만 새 단서를 덮지 않는 짧은 겹침을 시험한다.",
+      "related_catalog_techniques": [
+        "space_clue_action",
+        "tension_driven_transition"
+      ],
+      "difference_from_existing": "같은 구도에서 상태를 바꾸는 비교와 출입구 안팎의 동선 연결을 대조했다. 이 후보의 적용 지점은 같은 물건을 알아보면서 시점을 바꿔 그 맞은편에서만 읽히는 단서에 이르는 순간이다.",
+      "apply_when": [
+        "앞면과 뒷면에서 서로 다른 단서를 확인할 때",
+        "두 카메라 위치에서 같은 큰 색 띠나 형태를 모바일에서도 유지할 수 있을 때"
+      ],
+      "avoid_when": [
+        "상대가 누구인지 일찍 드러나거나 앞뒤·좌우를 혼동하게 되는 장면",
+        "두 이미지의 겹침이 물건 두 개나 실제 반사처럼 읽히는 장면",
+        "방향과 거리 판단이 급한 접촉이나 추격 순간"
+      ],
+      "suitable_visual_styles": [
+        "horror_retro_3d",
+        "horror_painterly"
+      ],
+      "style_limits": "레트로 3D는 큰 면과 깨진 도색을 유지한다. 회화 스타일은 윤곽과 밝기 대비로 물건을 구별한다.",
+      "qa": [
+        "앞뒤의 표식, 돌출부, 닳은 위치와 새 카메라의 공간 축을 자산 두 차례 검수에서 대조",
+        "작은 가로·세로 화면에서 표식 하나와 새 단서 하나를 각각 식별",
+        "최종 음성의 공개 시점과 나란히 놓고 겹침이 단서를 가리거나 동시에 두 개로 보일 때 전환 수정"
+      ],
+      "usage_status": "candidate_not_selected_or_implemented",
+      "report_path": "planning/horror-reference-monitoring/2026-12-21/report.ko.md",
+      "reviewed_at": "2026-12-21T10:00:54+09:00",
+      "overlap_check": {
+        "project_id": "2026-031-carts-barrier-depot",
+        "result": "031의 이동 경로·카메라 높이 대비, 고정 정면 행선지 비교를 대조했다. 이번 제안은 물건 양면의 단서 분리에 한정한다."
+      },
+      "limitations": [
+        "세 정지 프레임의 겹침만 관찰했다. 전환 길이, 연속 동작, 직접 청취 및 효과는 검증 범위 밖이다."
+      ]
+    },
+    {
+      "id": "2026-12-21-premise-market-double-clock",
+      "kind": "premise_candidate",
+      "working_title": "뒤쪽 통로의 여섯 시",
+      "cold_open_line": "시계 양쪽을 여섯 시로 맞추자, 벽이던 자리에서 누가 제 공구 가방을 잡았어요.",
+      "premise": "폐업을 앞둔 실내시장에서 양면 시계 기계부를 점검하던 수리 기사가 바늘을 맞출 때마다 막힌 뒤쪽 통로의 셔터 아래에 낯선 길이 생기는 것을 본다.",
+      "horror_type": "explicit_ghost",
+      "character": "마지막 철거 목록에 남은 양면 시계를 회수하러 온 수리 기사",
+      "rule": "양쪽 시곗바늘이 같은 시각을 가리키는 동안 뒤쪽 통로의 막힌 셔터가 다른 통로와 이어진다.",
+      "recurring_object": "짙은 청색 테두리의 큰 벗겨짐과 서로 다른 두 분침",
+      "independent_event_and_ending": "정상 앞면과 한 칸 어긋난 뒷면을 대조한다. 두 면을 맞추자 셔터 아래의 발자국, 뒤쪽 통로의 사람 윤곽, 공구 가방을 잡는 손이 차례로 드러난다. 점검을 마치려던 행동이 통로를 여는 조건이었음을 깨닫고 한쪽 분침을 어긋나게 한다. 실제 출구로 돌아온 기사에게는 셔터 안에 남은 가방의 끌리는 소리가 들린다.",
+      "sources": [
+        {
+          "video_id": "NJMYfoKoCXU",
+          "url": "https://www.youtube.com/watch?v=NJMYfoKoCXU",
+          "sample_seconds": [
+            1429.161066,
+            1434.161066,
+            1439.161066
+          ],
+          "scope": "muted_paused_visual_frames_only"
+        }
+      ],
+      "borrowed_axis_only": "같은 물건의 방향이 바뀔 때 보이는 정보가 달라진다는 일반 시각 발상.",
+      "recommended_visual_style": "horror_retro_3d",
+      "alternative_visual_styles": [
+        "horror_painterly"
+      ],
+      "visual_reason": "시장 통로는 회청색과 낮은 조도로 잡고, 한쪽 작업등으로 시계의 벗겨진 테두리와 셔터 틈을 남긴다. 넓은 통로, 시계 옆면, 맞은편의 낮은 시점은 별도 자산으로 설계한다.",
+      "editing_direction": "space_clue_action 중심. 반대편 카메라에서 큰 색 띠로 같은 시계를 확인시키고 분침 차이를 크게 읽힌다. 전환 후보는 시계 양면 연결 한 번을 시험 대상으로 삼는다.",
+      "related_editing_candidate": "2026-12-21-object-marker-opposite-angle",
+      "truth_label": "fiction",
+      "overlap_check": {
+        "nearest_project": "2026-031-carts-barrier-depot",
+        "changed_elements": {
+          "job": "카트 마감 직원·방음벽 보수자·배차 담당자에서 시계 수리 기사",
+          "taboo_or_rule": "잠금·진동·배차 신호에서 두 시각의 일치",
+          "object": "카트·패널·버스에서 양면 시계와 셔터",
+          "twist": "추적 경로와 접촉에서 같은 시각이 닫힌 두 통로를 연결하는 조건"
+        },
+        "result": "031의 마감 업무 축과 011의 탑·종 단서를 대조했다. 장소, 작업, 규칙, 물건, 결말을 새로 구성했다."
+      },
+      "usage_status": "candidate_not_selected_or_implemented",
+      "report_path": "planning/horror-reference-monitoring/2026-12-21/report.ko.md",
+      "reviewed_at": "2026-12-21T10:00:54+09:00",
+      "limitations": [
+        "후속 브리프 검토용 창작 발상. 원고, 스타일, 보이스, BGM과 제작 검수는 해당 프로젝트에서 기록한다."
+      ]
     }
   ]
 }
